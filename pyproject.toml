@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heart-disease-prediction"
+version = "0.1.0"
+description = "End-to-end heart disease prediction project"
+dependencies = [
+    "ucimlrepo",
+    "ipykernel"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
