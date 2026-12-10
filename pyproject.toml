@@ -9,7 +9,8 @@ description = "End-to-end heart disease prediction project"
 dependencies = [
     "ucimlrepo",
     "ipykernel",
-    "pandas"
+    "pandas",
+    "matplotlib"
 ]
 
 [tool.setuptools.packages.find]
