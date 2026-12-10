@@ -1,0 +1,3 @@
+# This function transforms the target variable for heart disease prediction. It converts the target variable into a binary format, where values greater than 0 are mapped to 1 (indicating the presence of heart disease) and values equal to or less than 0 are mapped to 0 (indicating the absence of heart disease). This transformation is useful for binary classification tasks in machine learning models.
+def transform_target(y):
+    return (y > 0).astype(int)
