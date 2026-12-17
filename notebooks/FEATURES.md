@@ -1,0 +1,4 @@
+| Type | Features |
+|---|---|
+| **Numerical** | `age`: Patient's age (years).<br>`trestbps`: Resting blood pressure (mm Hg).<br>`chol`: Serum cholesterol (mg/dl).<br>`thalach`: Maximum heart rate achieved.<br>`oldpeak`: ST depression induced by exercise relative to rest.<br>`ca`: Number of major vessels (0–3) colored by fluoroscopy. | 
+| **Categorical** | `sex`: 1 = male; 0 = female.<br>`cp`: 1 = typical angina; 2 = atypical angina; 3 = non-anginal pain; 4 = asymptomatic.<br>`fbs`: Fasting blood sugar > 120 mg/dl (1 = true; 0 = false).<br>`restecg`: 0 = normal; 1 = ST-T wave abnormality; 2 = left ventricular hypertrophy.<br>`exang`: 1 = yes; 0 = no.<br>`slope`: 1 = upsloping; 2 = flat; 3 = downsloping.<br>`thal`: 3 = normal; 6 = fixed defect; 7 = reversible defect. |
