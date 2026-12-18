@@ -10,7 +10,11 @@ dependencies = [
     "ucimlrepo",
     "ipykernel",
     "pandas",
-    "matplotlib"
+    "matplotlib",
+    "scipy",
+    "seaborn",
+    "statsmodels",
+    "scikit-learn"
 ]
 
 [tool.setuptools.packages.find]
