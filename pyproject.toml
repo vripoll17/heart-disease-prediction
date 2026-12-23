@@ -15,7 +15,9 @@ dependencies = [
     "seaborn",
     "statsmodels",
     "scikit-learn",
-    "xgboost"
+    "xgboost",
+    "numpy",
+    "joblib"
 ]
 
 [tool.setuptools.packages.find]
